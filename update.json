@@ -5,6 +5,7 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "Fixed: feet point the right way, no snapping",
       "Fixed: no more back arch or forward lean",
       "New: Find thrusts reads hip thrusts from a straight-on video",
       "New: Pick the dancer when a video has more than one person",
@@ -14,5 +15,5 @@
       "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "4a9fb145607527d0fc69352a2ee88b87e8a985ddc821134b7a589b2fdbdd5392"
+  "sha256": "e4f124a88041dbd1a18c3af05c06c3d750cb0778e9f33edb071bab6147aa0e16"
 }
