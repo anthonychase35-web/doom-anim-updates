@@ -5,6 +5,7 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "Fixed: no more back arch or forward lean",
       "New: Find thrusts reads hip thrusts from a straight-on video",
       "New: Pick the dancer when a video has more than one person",
       "New: Change speed and Make seamless loop",
@@ -13,5 +14,5 @@
       "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "f20355a0c34868b866c477bd8bbf92b4931ba191959cc0134d8d31ee43edd33c"
+  "sha256": "4a9fb145607527d0fc69352a2ee88b87e8a985ddc821134b7a589b2fdbdd5392"
 }
