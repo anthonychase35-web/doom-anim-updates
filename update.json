@@ -1,5 +1,5 @@
 {
-  "name": "DOOM Anim",
+  "name": "DOOM Studio SL",
   "version": "0.5.0",
   "blender_min": "4.2.0",
   "date": "2026-12-21",
@@ -15,5 +15,5 @@
       "Updates: check for new versions from here"
     ]
   },
-  "sha256": "67d2bd3944d41f167cbfef0da592709838ab618cdde8c04114384d26cf6e36e6"
+  "sha256": "b62a04f62a104468bdd95f384346409d4ff514b933b54ee987e75b0183e913a2"
 }
