@@ -5,13 +5,13 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "New: Find thrusts reads hip thrusts from a straight-on video",
       "New: Pick the dancer when a video has more than one person",
       "New: Change speed and Make seamless loop",
-      "New: Add hip thrusts, marked while you watch the video",
       "The video plays beside the avatar with sound and a volume slider",
       "Bone rings fit the body; bones that move nothing stay hidden",
       "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "0235714e3fdbae7a505480be57f405726d165b9906c9083689284c112373c3e1"
+  "sha256": "f20355a0c34868b866c477bd8bbf92b4931ba191959cc0134d8d31ee43edd33c"
 }
