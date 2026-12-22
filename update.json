@@ -7,11 +7,11 @@
     "0.5.0": [
       "New: Add hip thrusts, marked while you watch the video",
       "The video now plays beside the avatar, with its sound",
-      "Hip thrusts come through from side-angle videos",
+      "Arms no longer snap when raised into a flex",
       "Straight-on videos no longer lean forward",
       "Outlined sign letters and better neon text",
       "Updates: check for new versions from here"
     ]
   },
-  "sha256": "cd9360779d6c447ffd0dc60364348edb8719975ba9f0f7c8c90c37550b577326"
+  "sha256": "96e25dfc40b3a81b582b663cb3189c7791f9476770b900519f99a021e9f3b4cc"
 }
