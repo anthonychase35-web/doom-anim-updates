@@ -2,15 +2,16 @@
   "name": "Blackforge",
   "version": "0.5.0",
   "blender_min": "4.2.0",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "notes": {
     "0.5.0": [
-      "New: Add hip thrusts button for videos filmed straight on (TikTok)",
-      "Hip thrusts and sways come through from side-angle videos",
+      "New: Add hip thrusts, marked while you watch the video",
+      "The video now plays beside the avatar, with its sound",
+      "Hip thrusts come through from side-angle videos",
       "Straight-on videos no longer lean forward",
       "Outlined sign letters and better neon text",
       "Updates: check for new versions from here"
     ]
   },
-  "sha256": "cb6fcf577a0a7444332b11ba93023404cb4e48299bc08d62fa19b0410182dfb7"
+  "sha256": "cd9360779d6c447ffd0dc60364348edb8719975ba9f0f7c8c90c37550b577326"
 }
