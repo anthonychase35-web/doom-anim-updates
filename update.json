@@ -6,9 +6,10 @@
   "notes": {
     "0.5.0": [
       "Hip thrusts and sways come through from video",
+      "Straight-on videos no longer lean forward",
       "Outlined sign letters and better neon text",
       "Updates: check for new versions from here"
     ]
   },
-  "sha256": "8b6721f2a3110f8288717374e25de4bb7a721d5388fb71a3a286062a3618cb9d"
+  "sha256": "cf4dd27f7915f40cb57e62b6878c3adefc1c47a289ade4aca15f02f9a3b97dec"
 }
