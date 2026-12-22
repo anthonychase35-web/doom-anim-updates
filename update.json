@@ -7,11 +7,11 @@
     "0.5.0": [
       "New: Add hip thrusts, marked while you watch the video",
       "The video now plays beside the avatar, with its sound",
+      "Bone rings fit the body, with foot pads and hand boxes",
       "Arms no longer snap when raised into a flex",
       "Straight-on videos no longer lean forward",
-      "Outlined sign letters and better neon text",
       "Updates: check for new versions from here"
     ]
   },
-  "sha256": "96e25dfc40b3a81b582b663cb3189c7791f9476770b900519f99a021e9f3b4cc"
+  "sha256": "8cb4bb04832052e02747c3ee564e2cba820baddc26a464206a9bb77423ffd385"
 }
