@@ -5,13 +5,13 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "New: Change speed (faster or slower without recapturing)",
       "New: Make seamless loop (no jump when a dance starts over)",
       "New: Add hip thrusts, marked while you watch the video",
       "The video plays beside the avatar with sound and a volume slider",
       "Bone rings fit the body; bones that move nothing stay hidden",
-      "Arms no longer snap when raised into a flex",
-      "Faster video capture and .anim export"
+      "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "8aaf0683c53052b6d9ca43c6fee19c490f6d05e3e3af9b8b6c2a65eb03395580"
+  "sha256": "586114ab3ff2bba3b7317d693585e0a90bc0cb66038b532fb6e10629722960d8"
 }
