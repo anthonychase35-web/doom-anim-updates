@@ -6,12 +6,12 @@
   "notes": {
     "0.5.0": [
       "New: Add hip thrusts, marked while you watch the video",
-      "The video now plays beside the avatar, with its sound",
+      "The video plays beside the avatar with sound and a volume slider",
       "Bone rings fit the body; bones that move nothing stay hidden",
       "Arms no longer snap when raised into a flex",
-      "Straight-on videos no longer lean forward",
+      "Faster video capture and .anim export",
       "Updates: check for new versions from here"
     ]
   },
-  "sha256": "b3543bf520dd7646f5d1eccea0d275af927da96ad6e27a44b4c950fe08643d7d"
+  "sha256": "327f6c082d11392891b0431512011ee6a56025abadf772f1c1f1b1d0d5dc5fc2"
 }
