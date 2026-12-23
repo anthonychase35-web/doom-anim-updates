@@ -5,6 +5,9 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "New: Getting started guide (top button)",
+      "New: Smooth motion takes out small shakes",
+      "New: warns if a file is too big for SL",
       "Fixed: feet point the right way, no snapping",
       "Fixed: no more back arch or forward lean",
       "New: Find thrusts reads hip thrusts from a straight-on video",
@@ -15,5 +18,5 @@
       "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "e4f124a88041dbd1a18c3af05c06c3d750cb0778e9f33edb071bab6147aa0e16"
+  "sha256": "d8c34f91d250c710f0883e9a28a86e247af392d0bb9796df56cacf6820d8f6ba"
 }
