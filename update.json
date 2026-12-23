@@ -5,6 +5,9 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "New: works from high, low and close cameras",
+      "New: a tilted phone no longer tilts the dancer",
+      "New: camera can move around the dancer",
       "Fixed: crouching keeps knees off the floor",
       "Fixed: Pick the dancer never switches person",
       "Fixed: feet out of the picture stay down",
@@ -30,5 +33,5 @@
       "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "82c8dba18a0120484e32279f9410e2e07d770e72b11f094d75e75f70c83fc6de"
+  "sha256": "9142e29f7887d9e5e7a10e88c3081e97f33de0c0667ea15a07836553fbaadd57"
 }
