@@ -5,6 +5,10 @@
   "date": "2026-12-22",
   "notes": {
     "0.5.0": [
+      "Fixed: crouching keeps knees off the floor",
+      "Fixed: Pick the dancer never switches person",
+      "Fixed: feet out of the picture stay down",
+      "Fixed: arms out of the picture don't snap",
       "Fixed: Pick the dancer error the second time",
       "Fixed: closed fists no longer read as open",
       "Fixed: thumbs and wrists look natural",
@@ -26,5 +30,5 @@
       "Arms no longer snap; faster capture and export"
     ]
   },
-  "sha256": "6de984e3f8cbd7df70d0a4a6e9dece541106edcd484f250cea7d1cecd03e3fac"
+  "sha256": "82c8dba18a0120484e32279f9410e2e07d770e72b11f094d75e75f70c83fc6de"
 }
